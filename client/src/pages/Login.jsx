@@ -3,7 +3,6 @@ import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  HiShieldCheck,
   HiArrowLeft,
   HiOutlineLightningBolt as LightningIcon,
   HiOutlineMail as MailIcon,
@@ -79,7 +78,7 @@ const Login = () => {
       if (userData) {
         navigate(`/${role}/dashboard`);
       }
-    } catch (err) {
+    } catch {
       // Handled by AuthContext toast
     } finally {
       setLoading(false);
@@ -123,7 +122,7 @@ const Login = () => {
         setIsRegistering(false);
         resetForm();
       }
-    } catch (err) {
+    } catch {
       // Handled by AuthContext toast
     } finally {
       setLoading(false);

@@ -73,6 +73,7 @@ const AdminComplaints = () => {
 
   useEffect(() => {
     fetchComplaints();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [category, priority, status, searchQuery]);
 
   const handleSelectComplaint = async (complaint) => {
@@ -132,7 +133,7 @@ const AdminComplaints = () => {
         setReplies(prev => [...prev, res.data.reply]);
         setReplyText('');
       }
-    } catch (err) {
+    } catch {
       toast.error('Failed to post response.');
     } finally {
       setOpLoading(false);

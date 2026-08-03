@@ -62,6 +62,7 @@ const MyComplaints = () => {
 
   useEffect(() => {
     fetchComplaints();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [tab, searchQuery]);
 
   const handleSelectComplaint = async (complaint) => {

@@ -96,7 +96,7 @@ const Home = () => {
         if (res.data.success) {
           setAnnouncements(res.data.announcements.slice(0, 3));
         }
-      } catch (err) {
+      } catch {
         setAnnouncements([
           {
             _id: '1',

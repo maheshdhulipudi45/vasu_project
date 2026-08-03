@@ -65,7 +65,7 @@ const PrincipalAdmins = () => {
         toast.success('Admin account deleted.');
         setAdmins(prev => prev.filter(admin => admin._id !== id));
       }
-    } catch (err) {
+    } catch {
       toast.error('Error deleting admin account.');
     }
   };

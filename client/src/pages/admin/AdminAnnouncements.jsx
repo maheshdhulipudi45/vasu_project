@@ -18,7 +18,7 @@ const AdminAnnouncements = () => {
       if (res.data.success) {
         setAnnouncements(res.data.announcements);
       }
-    } catch (err) {
+    } catch {
       toast.error('Failed to load announcements.');
     } finally {
       setLoading(false);
@@ -41,7 +41,7 @@ const AdminAnnouncements = () => {
         setDescription('');
         setAnnouncements(prev => [res.data.announcement, ...prev]);
       }
-    } catch (err) {
+    } catch {
       toast.error('Failed to publish announcement.');
     } finally {
       setSubmitLoading(false);
@@ -56,7 +56,7 @@ const AdminAnnouncements = () => {
         toast.success('Notice deleted successfully.');
         setAnnouncements(prev => prev.filter(ann => ann._id !== id));
       }
-    } catch (err) {
+    } catch {
       toast.error('Failed to delete notice.');
     }
   };
