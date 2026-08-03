@@ -1,7 +1,14 @@
 import axios from 'axios';
 
+let apiURL = import.meta.env.VITE_API_URL || 'https://bvc-electrical-backend.onrender.com/api';
+
+// Normalize URL: Ensure it ends with /api to avoid "Resource not found" path mismatches
+if (apiURL && !apiURL.endsWith('/api') && !apiURL.endsWith('/api/')) {
+  apiURL = apiURL.endsWith('/') ? `${apiURL}api` : `${apiURL}/api`;
+}
+
 const API = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'https://bvc-electrical-backend.onrender.com/api',
+  baseURL: apiURL,
   headers: {
     'Content-Type': 'application/json',
   },
