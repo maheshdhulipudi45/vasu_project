@@ -144,7 +144,7 @@ If you are using a Gmail account to dispatch automated status emails:
 1. Install Vercel CLI or link your repository to GitHub.
 2. Create a project on Vercel pointing to the `client/` subdirectory.
 3. Configure the build override command: `npm run build`.
-4. Set Environment Variables: `VITE_API_URL=https://your-backend-render-url.onrender.com/api`.
+4. Set Environment Variables: `VITE_API_URL=https://bvc-electrical-backend.onrender.com/api`.
 
 ### Backend: Render
 1. Create a **Web Service** on Render linked to your repository.
